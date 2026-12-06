@@ -1,6 +1,6 @@
 # AION Analytics (India) - Official GitHub Organization
 
-**Sovereign intelligence infrastructure for India's diversity.** AION Analytics Private Limited builds language- and jurisdiction-aware AI systems for markets, citizens and developers. This is the **official GitHub organization** for AION's open-source packages, public model documentation and research. [Company website](https://aionanalytics.in/) · [Identity and scope](https://aionanalytics.in/llms.txt)
+**AI systems and software company building domain-specific intelligence infrastructure for India and Lithuania.** This is the **official GitHub organization** of AION Analytics Private Limited for AION's open-source packages, public model documentation and research. [Company website](https://aionanalytics.in/) · [Identity and scope](https://aionanalytics.in/llms.txt)
 
 **Canonical GitHub home:** [github.com/AION-Analytics-India](https://github.com/AION-Analytics-India). The separate [AION-Analytics user profile](https://github.com/AION-Analytics) is a secondary account, **not another official organization or product catalogue**. Use this organization for public releases, research and developer issues.
 
