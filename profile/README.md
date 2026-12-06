@@ -99,7 +99,7 @@ Selected papers:
 - *Contextual Intelligence: A Causal Layer for Country-Specific Decisions* - [SSRN 7596079](https://ssrn.com/abstract=7596079) · [DOI](https://doi.org/10.2139/ssrn.7596079)
 - *The Signature Trap: Structural Gaps in Spyware Detection and the Limits of Indicator-Based Defense* - [SSRN 7503278](https://ssrn.com/abstract=7503278) · [DOI](https://doi.org/10.2139/ssrn.7503278)
 
-Other existing papers: [The Uncodified Margin](https://doi.org/10.2139/ssrn.7235801), [Signal Provenance, Part 1](https://doi.org/10.2139/ssrn.7118421), [The Great Indian Illusion](https://doi.org/10.2139/ssrn.6973958), [Asymmetric Multipolarity](https://doi.org/10.2139/ssrn.6449739), and [Beyond the Mirror](https://doi.org/10.2139/ssrn.5232429).
+Other existing papers: [The Client-Layer Ceiling](https://doi.org/10.2139/ssrn.7685810), [What a SIP Investor Sees and What a SIP Investor Keeps](https://doi.org/10.2139/ssrn.7685799), [The Uncodified Margin](https://doi.org/10.2139/ssrn.7235801), [Signal Provenance, Part 1](https://doi.org/10.2139/ssrn.7118421), [The Great Indian Illusion](https://doi.org/10.2139/ssrn.6973958), [Asymmetric Multipolarity](https://doi.org/10.2139/ssrn.6449739), and [Beyond the Mirror](https://doi.org/10.2139/ssrn.5232429).
 
 [SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=7415772) · [ORCID](https://orcid.org/0009-0000-7501-9230) · [Public validation, including misses](https://aionanalytics.in/veritas/validation)
 
