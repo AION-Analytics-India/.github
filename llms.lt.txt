@@ -15,7 +15,7 @@
 - Kuriamos versijos „Android“ programa: telefone matomų pritaikymo neįgaliesiems paslaugų ir įrenginio administratorių peržiūra; pasirinktinis sąraše esančių DNS domenų blokavimas, kol filtras įjungtas; vietinė atmestų užklausų istorija; turimų žinomų požymių diagnostika ir naudotojo pasirenkami veiksmai.
 - **Nepatvirtinta:** visų programėlių jautrių leidimų inventorizacija, kiekvienos DNS užklausos priskyrimas konkrečiai programėlei, patikimas visų šnipinėjimo programų aptikimas arba centralizuotas organizacijos telefonų valdymas.
 - DNS filtrą riboja „Android“ VPN ir „Private DNS“ sąveika. Pažangesni palyginimai patikrinti kūrimo aplinkoje, tačiau dar laukia bandymų fiziniame telefone.
-- Tik siūlomos, šiuo metu neveikiančios prenumeratos kainos: 14,99 € metams vienam telefonui; 34,99 € metams iki trijų telefonų. Mokamas atsiskaitymas neįjungtas.
+- Mokamas atsiskaitymas neįjungtas.
 - [Lietuviškas README](https://github.com/AION-Analytics-India/.github/blob/main/products/sargas/README.lt.md).
 
 ## Lietuvos rinkos kalendorius — paskelbtas MIT licencijos „Python“ paketas
