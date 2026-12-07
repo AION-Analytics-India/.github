@@ -25,14 +25,8 @@ Organisations may need to assess Android device risk before relying on a device 
 
 VPN/Private DNS compatibility and unobserved traffic limit the filter. Google Play Protect remains complementary, not replaced.
 
-## Proposed consumer pricing — not available to purchase
+## Plans: not on sale
 
-| Tier | Planned annual price | Android devices |
-| --- | ---: | --- |
-| Essential | Free | 1 |
-| Personal | €14.99 | 1 |
-| Family | €34.99 | Up to 3 |
-
-Prices and included future recurring functions require product, legal, VAT, checkout and support sign-off. A limited shared India/Lithuania pilot is advertised. No automatic paid conversion.
+No price is published here. Pricing is planned and sales have not opened; the [product page](https://aionanalytics.in/models/sargas/en) shows the planned plans. Prices and included future recurring functions require product, legal, VAT, checkout and support sign-off. A limited shared India/Lithuania pilot is advertised. No automatic paid conversion.
 
 **Documentation-only publication. No APK, source licence or security warranty.** [Lithuanian description](README.lt.md) · [Live website](https://aionanalytics.in/models/sargas/en) · [Cross-platform publication status](../PUBLICATION_MANIFEST.md).
