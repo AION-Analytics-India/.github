@@ -10,6 +10,8 @@
 
 ## Mobile privacy and security (Android, pilot)
 
+[![Download for Android (pilot)](https://img.shields.io/badge/download-Android%20pilot-3fb950?logo=android&logoColor=white)](https://aionanalytics.in/models/prahari)
+
 **[AION Prahari](https://aionanalytics.in/models/prahari) · India.** Prahari checks your Android phone, on the phone, and shows only what needs your attention. Status: pilot; Android; English. The app is downloaded by email from the product page, and each feature there is labelled Live, In pilot or Planned. Subscriptions open after the pilot and are not on sale. Prahari has not been tested against real spyware, and how much spyware it finds is unmeasured. A match is a reason to look closely, not proof. [For organisations: pilot requests](https://aionanalytics.in/models/prahari/enterprise) · [Public documentation](https://github.com/AION-Analytics-India/.github/tree/main/products/prahari) · [Comparison](https://github.com/AION-Analytics-India/.github/blob/main/products/prahari/COMPARISON.md) · [Diagrams](https://github.com/AION-Analytics-India/.github/blob/main/products/DIAGRAMS.md)
 
 **[AION Sargas](https://aionanalytics.in/models/sargas) · Lithuania** ([English page](https://aionanalytics.in/models/sargas/en)): launching soon; limited pilot by email registration; pricing is planned and sales have not opened.
