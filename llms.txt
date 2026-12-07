@@ -1,6 +1,6 @@
 # AION Analytics: developer discovery index (GitHub)
 
-> Developer-facing index of AION Analytics' public libraries, API interfaces, documentation and research citations on GitHub. Maintained by AION Analytics Private Limited (India). Reviewed 2026-12-06. The authoritative index for products, status and access is the website's https://aionanalytics.in/llms.txt; where this file and the website differ, the website wins. Prices and limits are not repeated here; see https://aionanalytics.in/apis.
+> Developer-facing index of AION Analytics' public libraries, API interfaces, documentation and research citations on GitHub. Maintained by AION Analytics Private Limited (India). Reviewed 2026-12-07. The authoritative index for products, status and access is the website's https://aionanalytics.in/llms.txt; where this file and the website differ, the website wins. Prices and limits are not repeated here; see https://aionanalytics.in/apis.
 
 ## Organization and accounts
 
@@ -29,7 +29,8 @@
 
 - [Know Your Rights client and documentation](https://github.com/AION-Analytics-India/know-your-rights): public client for the hosted Indian legal-information pilot. Product page: https://aionanalytics.in/models/know-your-rights
 - [Lithuanian Tax Assistant guide](https://github.com/AION-Analytics-India/.github/blob/main/products/lt-tax-assistant/llms.txt): browser pilot of Lithuanian personal-income-tax calculations with statutory references. Pilot, not tax advice.
-- [AION Sargas guide](https://github.com/AION-Analytics-India/.github/blob/main/products/sargas/llms.txt) and [AION Prahari documentation](https://github.com/AION-Analytics-India/.github/tree/main/products/prahari): Android privacy and device-security pilots (Lithuania and India). Pilots, not open-source releases.
+- [AION Prahari](https://aionanalytics.in/models/prahari) (India): Android app that checks the phone on the phone and shows what needs attention. Status: pilot; the Android app is downloaded by email from the page; each feature is labelled Live, In pilot or Planned; subscriptions open after the pilot and are not on sale. It has not been tested against real spyware; how much spyware it finds is unmeasured. Organisations: https://aionanalytics.in/models/prahari/enterprise . Public documentation: https://github.com/AION-Analytics-India/.github/tree/main/products/prahari . Not an open-source release.
+- [AION Sargas guide](https://github.com/AION-Analytics-India/.github/blob/main/products/sargas/llms.txt) (Lithuania): Android phone privacy. Status on the website (https://aionanalytics.in/models/sargas): launching soon; limited pilot by email registration; pricing is planned and sales have not opened. Not an open-source release.
 - Lithuanian-language index: https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt
 
 ## Research citations
