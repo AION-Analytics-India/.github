@@ -30,7 +30,7 @@ Organizacija gali svarstyti ribotos apimties įrenginių rizikos vertinimą darb
 
 - DNS filtras naudoja „Android“ VPN leidimą; gali būti nesuderinamas su kita VPN paslauga arba griežtu „Private DNS“. Nemato viso tinklo srauto. „Mac“ aplinkoje atliekama „iPhone“ atsarginės kopijos analizė nėra nuolatinė „iOS“ apsauga.
 - Pirmiesiems **100 priimtų** naudotojų bendroje „Sargas“ ir „Prahari“ bandomojoje programoje numatyta nemokama prieiga; registracijos užklausa savaime nereiškia priėmimo.
-- **Siūlomos, bet dar neparduodamos** kainos: „Essential“ nemokamas; „Personal“ 14,99 €/metus vienam „Android“ įrenginiui; „Family“ 34,99 €/metus iki trijų. Mokėjimai ir automatinis perėjimas į mokamą planą neįjungti.
+- Mokėjimai ir automatinis perėjimas į mokamą planą neįjungti.
 - Aptikimo veiksmingumas ir klaidingų pranešimų dažnis tikrų šnipinėjimo programų atveju neišmatuoti. Rekomenduojama palikti įjungtą „Google Play Protect“.
 
 ## Dokumentacijos ribos
