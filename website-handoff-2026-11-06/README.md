@@ -6,7 +6,7 @@ This folder contains deployment **drafts** and the supporting discovery audit, h
 
 ## Files
 
-- [llms.txt](llms.txt): proposed curated AI/LLM content map for the website root. **Not yet deployed.**
+- [llms.txt](llms.txt): the 6 November draft of the website's AI/LLM content map, archived. It was superseded by the live file at https://aionanalytics.in/llms.txt; do not use this copy.
 - [robots.example.txt](robots.example.txt): **merge-only baseline**. Never overwrite an existing production robots.txt without inspecting its bot rules.
 - [sitemap.example.xml](sitemap.example.xml): candidate URLs, **not** a verified production sitemap. Validate every URL before use.
 - [DEPLOY_README.md](DEPLOY_README.md): website-agent instructions, precautions and checks.
