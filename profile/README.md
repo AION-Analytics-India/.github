@@ -125,7 +125,7 @@ AION Analytics Private Limited (India), founded by Lokesh Gupta, is an independe
 
 Information, not advice. AION Analytics is not registered with SEBI as a Research Analyst or Investment Adviser. Product outputs are not instructions to buy or sell. [Terms](https://aionanalytics.in/legal/terms) · [Privacy](https://aionanalytics.in/legal/privacy)
 
-Three provisional patent applications are publicly disclosed: IN202621086466 (signal provenance / Order Execution Agent), and IN202621118523 and IN202621119269 (Indian Market Intelligence). Proprietary implementations remain confidential. [Current product disclosures](https://aionanalytics.in/models)
+Three provisional patent applications are publicly disclosed: IN202621086466 (signal provenance / AION Setu, previously the Order Execution Agent), and IN202621118523 and IN202621119269 (Indian Market Intelligence). Proprietary implementations remain confidential. [Current product disclosures](https://aionanalytics.in/models)
 
 [Website](https://aionanalytics.in/) · [LinkedIn](https://www.linkedin.com/company/aion-analytics-india/) · [Hugging Face](https://huggingface.co/aion-analytics-india) · [Google Scholar](https://scholar.google.com/citations?user=QuCFm9YAAAAJ) · [X](https://x.com/aion_analytics_) · [YouTube](https://www.youtube.com/@aionanalytics) · [Instagram](https://www.instagram.com/aion_analytics/) · [Threads](https://www.threads.com/%40aion_analytics) · [Telegram](https://t.me/aionanalyticsindia) · [Discord](https://discord.gg/Dk9Pjc9cVa)
 
