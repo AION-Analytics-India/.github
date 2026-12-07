@@ -30,7 +30,7 @@ A controlled evaluation may help organisations examine Android device-risk workf
 
 - Android OS; optional DNS filtering uses Android's VPN service and may conflict with an existing VPN or strict Private DNS and cannot intercept all traffic. macOS iPhone-backup diagnostics are a separate on-demand companion workflow, not iOS continuous filtering.
 - Pilot: first **100 admitted users across Sargas and Prahari together** receive free pilot access; requesting an email does not guarantee admission.
-- **Planned, not purchasable**: Essential free; Personal €14.99/year for one Android device; Family €34.99/year for up to three. No payment, subscription entitlement or automatic conversion is in force.
+- **Planned, not purchasable**: pricing is planned and sales have not opened; the planned plans are shown on https://aionanalytics.in/models/sargas/en . No payment, subscription entitlement or automatic conversion is in force.
 - Real-world spyware detection sensitivity/false positives remain unmeasured. Keep Google Play Protect enabled.
 
 ## Rights and interpretation
