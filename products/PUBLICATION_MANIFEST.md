@@ -1,3 +1,5 @@
+> **7 December 2026:** this is the record of the 23 November 2026 publication and is kept unchanged below. The plans and prices it names were proposals at that time and are not repeated in the current documents. AION Prahari is now a public pilot with a download by email (https://aionanalytics.in/models/prahari); AION Sargas is launching soon (https://aionanalytics.in/models/sargas/en). The product pages are the authority for status and plans.
+
 # Publication and claim-status register
 
 **Review date:** 2026-11-23. **Current canonical documentation:** [GitHub organisation public mobile-privacy catalogue](https://github.com/AION-Analytics-India/.github/tree/main/products/). This is a documentation-only interim location, **not** either requested independent product repository. The private `AION-Analytics/sovereign-sentinel` repository has not been published.
