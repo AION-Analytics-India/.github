@@ -25,15 +25,9 @@ Organizacijoms svarbu įvertinti „Android“ įrenginių riziką, kai jais pas
 
 DNS filtro galimybes riboja VPN, „Private DNS“ ir neatpažįstamas tinklo srautas. „Google Play Protect“ turėtų likti įjungtas.
 
-## Planuojamos metinės kainos — mokėjimai dar nepriimami
+## Planuojamos metinės kainos: mokėjimai dar nepriimami
 
-| Planas | Siūloma metinė kaina | „Android“ įrenginių skaičius |
-| --- | ---: | --- |
-| „Essential“ | Nemokamai | 1 |
-| „Personal“ | 14,99 € | 1 |
-| „Family“ | 34,99 € | Iki 3 |
-
-Kainas, PVM, programos funkcijas, pagalbą naudotojams ir mokėjimus dar reikia patvirtinti. Ribotas Lietuvos ir Indijos bandomasis etapas nereiškia automatinės mokamos prenumeratos.
+Kainas, PVM, programos funkcijas, pagalbą naudotojams ir mokėjimus dar reikia patvirtinti. Ribotas Lietuvos ir Indijos bandomasis etapas nereiškia automatinės mokamos prenumeratos. [aionanalytics.in/models/sargas](https://aionanalytics.in/models/sargas)
 
 **Čia skelbiama tik dokumentacija. Programos, išeities kodo licencijos ir saugumo garantijos nesuteikiamos.** [English](README.md) · [Paskelbimo būklė](../PUBLICATION_MANIFEST.md).
 
