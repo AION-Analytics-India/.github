@@ -12,3 +12,5 @@
 10 December 2026: profile/README.md reordered on the founder's approval: open-source tools with `pip install` lines first, then start-here routes, featured repositories (calendars first), flagship infrastructure and hosted products; company and legal notices last. No text removed except the calendar verification date (now 10 December 2026, read on PyPI). NO_MAP_IMPACT runtime.
 
 10 December 2026: internal working files removed on the founder's instruction ("Remove internal files"): the folder `website-handoff-2026-11-06/` (6 November discovery audit and website handoff drafts), `products/DEVTO_DRAFT.md` and `products/tools/publish_devto.py`. The product documentation in `products/` and the profile README are unchanged apart from the two links to the removed draft. The files remain in the git history. NO_MAP_IMPACT runtime.
+
+10 December 2026: `LICENSE` added (AION Proprietary Licence for this repository's own files), founder's open-core licence decision of 10 December 2026. Each other repository's licence still governs that repository. NO_MAP_IMPACT runtime.
