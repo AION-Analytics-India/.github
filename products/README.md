@@ -7,7 +7,7 @@
 - [All three Lithuanian products (English)](../llms.txt) · [Lietuviškai](../llms.lt.txt) · [LT Tax Assistant](lt-tax-assistant/README.md)
 - [Device and institutional diagrams](DIAGRAMS.md)
 - [Release and platform publication register](PUBLICATION_MANIFEST.md)
-- [Published DEV Community article (23 Nov 2026)](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl) · [Historical pre-publication draft](DEVTO_DRAFT.md)
+- [Published DEV Community article (23 Nov 2026)](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl)
 - [Main website model family](https://aionanalytics.in/models/sovereign-sentinel)
 - [Hugging Face original documentation mirror](https://huggingface.co/spaces/aion-analytics-india/README) · [GitLab publication](https://gitlab.com/aion-analytics-india/mobile-privacy-security)
 

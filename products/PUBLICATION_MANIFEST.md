@@ -52,7 +52,7 @@ Institutional evaluation and licensing are separate and individually contracted.
 ## Release and cross-platform parity
 
 - **Website:** user-facing source of product availability and prices.
-- **GitHub:** living public documentation and evidence/status register; the earlier source document [DEVTO_DRAFT.md](DEVTO_DRAFT.md) is a **historical, unpublished draft**, not the expanded DEV article that was published.
+- **GitHub:** living public documentation and evidence/status register; the earlier source document DEVTO_DRAFT.md (removed from this repository on 10 December 2026 as an internal working file; it remains in the git history) is a **historical, unpublished draft**, not the expanded DEV article that was published.
 - **Hugging Face / GitLab:** the agent mirrored the *original* GitHub documentation snapshot. Their retained original register can therefore accurately describe the **state before** cross-platform publication. Do not treat that snapshot's old "unpublished" lines as present-day status.
 - **DEV:** a separately expanded article is live; its title and full text **differ from the earlier GitHub draft**. Do not claim byte-identical parity between them. [Published article](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl).
 - A future mirror refresh should publish a dated sync receipt with commit SHA, path list and SHA-256 content matches; **semantic consistency is supported**, but byte-for-byte parity across all public platforms is **not independently demonstrated**.
