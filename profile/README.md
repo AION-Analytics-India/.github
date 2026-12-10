@@ -2,42 +2,32 @@
 
 **AI systems and software company building domain-specific intelligence infrastructure for India and Lithuania.** This is the **official GitHub organization** of AION Analytics Private Limited for AION's open-source packages, public model documentation and research. [Company website](https://aionanalytics.in/) · [Identity and scope](https://aionanalytics.in/llms.txt)
 
-**Canonical GitHub home:** [github.com/AION-Analytics-India](https://github.com/AION-Analytics-India). The separate [AION-Analytics user profile](https://github.com/AION-Analytics) is a secondary account, **not another official organization or product catalogue**. Use this organization for public releases, research and developer issues.
+## Open-source tools
 
-**Flagship professional infrastructure:** [AION Intraday Infrastructure](https://github.com/AION-Analytics-India/aion-intraday-infrastructure) documents professional, licensed market-data processing, institutional quant analytics and proposed customer-isolated delivery. This is a documentation-only offer, not a retail trading product or a generally available signal lease.
+- **[Indian Market Calendar](https://github.com/AION-Analytics-India/aion-indian-market-calendar):** MIT-licensed calendar and session utilities for Indian markets, including settlement-day and expiry-date interfaces. [PyPI](https://pypi.org/project/aion-indian-market-calendar/)
+- **[Lithuanian Market Calendar](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar):** MIT-licensed computed Lithuanian holidays, TARGET settlement-day utilities and exchange calendars using refreshed data. [PyPI](https://pypi.org/project/aion-lithuanian-market-calendar/)
+- **[MCP Server](https://github.com/AION-Analytics-India/aion-mcp-server):** an AGPL-3.0-or-later-licensed wrapper for the hosted Indian Market Intelligence service. The wrapper license does not cover the proprietary inference service or confer API access. [License](https://github.com/AION-Analytics-India/aion-mcp-server/blob/main/LICENSE) · [Access and entitlements](https://aionanalytics.in/apis)
 
-**Flagship execution and provenance:** [AION Setu](https://aionanalytics.in/models/order-execution-agent) is a universal broker-execution architecture focused on simpler customer API onboarding, local customer-controlled execution safeguards and an auditable signal-to-order chain. Broker-specific deployment and exchange approval remain separate gates. Pending Indian provisional patent application **202621086466** was filed by Lokesh Gupta individually; it is not a granted patent or a representation of automatic company ownership. Public technical evaluation and licensing are by institutional enquiry.
+Install from PyPI:
 
-## Mobile privacy and security (Android, pilot)
+```sh
+pip install aion-indian-market-calendar
+pip install aion-lithuanian-market-calendar
+pip install aion-indian-market-intelligence-mcp
+```
 
-[![Download for Android (pilot)](https://img.shields.io/badge/download-Android%20pilot-3fb950?logo=android&logoColor=white)](https://aionanalytics.in/models/prahari)
+The two calendars need no AION account or API key. The MCP server installs freely, but answers come from the hosted service, which needs credentials and model-specific entitlements ([access](https://aionanalytics.in/apis)).
 
-**[AION Prahari](https://aionanalytics.in/models/prahari) · India.** Prahari checks your Android phone, on the phone, and shows only what needs your attention. Status: pilot; Android; English. The app is downloaded by email from the product page, and each feature there is labelled Live, In pilot or Planned. Subscriptions open after the pilot and are not on sale. Prahari has not been tested against real spyware, and how much spyware it finds is unmeasured. A match is a reason to look closely, not proof. [For organisations: pilot requests](https://aionanalytics.in/models/prahari/enterprise) · [Public documentation](https://github.com/AION-Analytics-India/.github/tree/main/products/prahari) · [Comparison](https://github.com/AION-Analytics-India/.github/blob/main/products/prahari/COMPARISON.md) · [Diagrams](https://github.com/AION-Analytics-India/.github/blob/main/products/DIAGRAMS.md)
+Current Calendar releases, verified on PyPI 10 December 2026:
 
-**[AION Sargas](https://aionanalytics.in/models/sargas) · Lithuania** ([English page](https://aionanalytics.in/models/sargas/en)): launching soon; limited pilot by email registration; pricing is planned and sales have not opened.
+- **[India 1.8.1](https://pypi.org/project/aion-indian-market-calendar/1.8.1/):** bundled 2026 data runs to 31 December 2026 (1.8.1, 3 December 2026; no holiday, session or event changed from 1.8.0). 1.8.0 added bounded 2026 exchange-session data, corrected NSE INR CDS hours (09:00-17:00 IST), separate currency holidays and date-specific Muhurat windows. Supported non-agri commodity hours distinguish US daylight-saving and standard-time seasons. No 2027 or agricultural-contract coverage claim. [Release details](https://github.com/AION-Analytics-India/aion-indian-market-calendar/blob/main/CHANGELOG.md)
+- **[Lithuania 1.3.0](https://pypi.org/project/aion-lithuanian-market-calendar/1.3.0/):** 16 Lithuanian statutory holiday entries, TARGET settlement utilities, 19 European session templates and verified 2026 full-day closures for Vilnius, Riga and Tallinn. Session templates are not verified holiday coverage for all 19 venues. [Release details](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar/blob/main/CHANGELOG.md)
 
-The product pages are the authority for status and access. No price is published here. [Published article on DEV Community](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl) · [Hugging Face mirror](https://huggingface.co/spaces/aion-analytics-india/README) · [GitLab mirror](https://gitlab.com/aion-analytics-india/mobile-privacy-security).
-
-## Lithuanian products · machine-readable EN / LT
-
-[AION Sargas](https://aionanalytics.in/models/sargas) (launching soon), [Lithuanian Market Calendar](https://aionanalytics.in/models/lithuanian-market-calendar), and the [Lithuanian Tax Assistant pilot](https://aionanalytics.in/lt-tax-demo.html) have separate release conditions and rights. [Developer index `llms.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.txt) · [Lietuviškas `llms.lt.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt). The calendar is an MIT Python package; Sargas (launching soon) and the Tax Assistant (pilot) are not open-source software releases.
-
-## Featured public repositories
-
-These six projects represent AION's current public developer tools and product disclosures. **Use the source repositories below**, not the older documentation mirror or the secondary GitHub user account.
-
-| Project | What visitors can use or inspect | Access |
-| --- | --- | --- |
-| **[AION Intraday Infrastructure](https://github.com/AION-Analytics-India/aion-intraday-infrastructure)** | Public documentation for professional intraday analytics, options Greeks, institutional APIs and proposed leased deployments. No raw market-data redistribution or retail signal access. | [Institutional review](https://github.com/AION-Analytics-India/aion-intraday-infrastructure) - [Data rights](https://github.com/AION-Analytics-India/aion-intraday-infrastructure/blob/main/docs/DATA_RIGHTS_AND_PRIVACY.md) |
-| **[Indian Market Calendar](https://github.com/AION-Analytics-India/aion-indian-market-calendar)** | NSE/BSE/MCX/CDS trading and settlement days, phases, expiries and holidays in Python | [MIT source](https://github.com/AION-Analytics-India/aion-indian-market-calendar) · [PyPI](https://pypi.org/project/aion-indian-market-calendar/) |
-| **[Lithuanian Market Calendar](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar)** | Lithuanian statutory days, TARGET euro settlement and supported European trading sessions | [MIT source](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar) · [PyPI](https://pypi.org/project/aion-lithuanian-market-calendar/) |
-| **[AION Sentinel documentation](https://github.com/AION-Analytics-India/aion-sentinel)** | Proprietary hosted financial, accounting and company-relationship analysis for human review; documentation only | [Product page](https://aionanalytics.in/models/sentinel) · [Public demo](https://aionanalytics.in/demo/sentinel) |
-| **[Indian Market Intelligence (IMI)](https://github.com/AION-Analytics-India/aion-indian-market-intelligence)** | Public integration, API contract and documentation for Indian financial-event sector impact | [Hosted API access](https://aionanalytics.in/apis) · [Model page](https://aionanalytics.in/models/indian-market-intelligence) |
-| **[Veritas](https://github.com/AION-Analytics-India/aion-veritas)** | Pre-open index probability bands and their public validation record, including misses (the methodology is not published) | [Public receipts](https://aionanalytics.in/veritas/validation) · [7-day NIFTY trial and plans](https://aionanalytics.in/veritas) |
-
-For published evidence, see **[AION Research](https://github.com/AION-Analytics-India/aion-research)**. The **[market-calendar data repository](https://github.com/AION-Analytics-India/aion-market-calendar-data)** supports both calendars but is not a separate end-user package.
+Both releases require Python >=3.10. Production automatic software installation remains disabled. Users must manually upgrade with pip; automatic calendar-data refresh does not install a new Python package. Earlier releases remain documented in the linked changelogs.
 
 ## Start here
+
+**Canonical GitHub home:** [github.com/AION-Analytics-India](https://github.com/AION-Analytics-India). The separate [AION-Analytics user profile](https://github.com/AION-Analytics) is a secondary account, **not another official organization or product catalogue**. Use this organization for public releases, research and developer issues.
 
 **This is the maintained publishing organization.** Start from the code repository if you plan to inspect, fork or contribute; use the listed PyPI release to install. The older [calendar documentation mirror](https://github.com/AION-Analytics-India/aion-indian-market-calendar-docs) is not the source repository.
 
@@ -67,18 +57,26 @@ Both packages automatically obtain published calendar-data updates through the s
 
 Next: [developer documentation](https://aionanalytics.in/for-developers), [institutional enquiries](https://aionanalytics.in/for-institutions), or [citizen services](https://aionanalytics.in/for-citizens).
 
-## Open-source tools
+## Featured public repositories
 
-- **[Indian Market Calendar](https://github.com/AION-Analytics-India/aion-indian-market-calendar):** MIT-licensed calendar and session utilities for Indian markets, including settlement-day and expiry-date interfaces. [PyPI](https://pypi.org/project/aion-indian-market-calendar/)
-- **[Lithuanian Market Calendar](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar):** MIT-licensed computed Lithuanian holidays, TARGET settlement-day utilities and exchange calendars using refreshed data. [PyPI](https://pypi.org/project/aion-lithuanian-market-calendar/)
-- **[MCP Server](https://github.com/AION-Analytics-India/aion-mcp-server):** an AGPL-3.0-or-later-licensed wrapper for the hosted Indian Market Intelligence service. The wrapper license does not cover the proprietary inference service or confer API access. [License](https://github.com/AION-Analytics-India/aion-mcp-server/blob/main/LICENSE) · [Access and entitlements](https://aionanalytics.in/apis)
+These six projects represent AION's current public developer tools and product disclosures. **Use the source repositories below**, not the older documentation mirror or the secondary GitHub user account.
 
-Current Calendar releases, verified 6 December 2026:
+| Project | What visitors can use or inspect | Access |
+| --- | --- | --- |
+| **[Indian Market Calendar](https://github.com/AION-Analytics-India/aion-indian-market-calendar)** | NSE/BSE/MCX/CDS trading and settlement days, phases, expiries and holidays in Python | [MIT source](https://github.com/AION-Analytics-India/aion-indian-market-calendar) · [PyPI](https://pypi.org/project/aion-indian-market-calendar/) |
+| **[Lithuanian Market Calendar](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar)** | Lithuanian statutory days, TARGET euro settlement and supported European trading sessions | [MIT source](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar) · [PyPI](https://pypi.org/project/aion-lithuanian-market-calendar/) |
+| **[AION Intraday Infrastructure](https://github.com/AION-Analytics-India/aion-intraday-infrastructure)** | Public documentation for professional intraday analytics, options Greeks, institutional APIs and proposed leased deployments. No raw market-data redistribution or retail signal access. | [Institutional review](https://github.com/AION-Analytics-India/aion-intraday-infrastructure) - [Data rights](https://github.com/AION-Analytics-India/aion-intraday-infrastructure/blob/main/docs/DATA_RIGHTS_AND_PRIVACY.md) |
+| **[AION Sentinel documentation](https://github.com/AION-Analytics-India/aion-sentinel)** | Proprietary hosted financial, accounting and company-relationship analysis for human review; documentation only | [Product page](https://aionanalytics.in/models/sentinel) · [Public demo](https://aionanalytics.in/demo/sentinel) |
+| **[Indian Market Intelligence (IMI)](https://github.com/AION-Analytics-India/aion-indian-market-intelligence)** | Public integration, API contract and documentation for Indian financial-event sector impact | [Hosted API access](https://aionanalytics.in/apis) · [Model page](https://aionanalytics.in/models/indian-market-intelligence) |
+| **[Veritas](https://github.com/AION-Analytics-India/aion-veritas)** | Pre-open index probability bands and their public validation record, including misses (the methodology is not published) | [Public receipts](https://aionanalytics.in/veritas/validation) · [7-day NIFTY trial and plans](https://aionanalytics.in/veritas) |
 
-- **[India 1.8.1](https://pypi.org/project/aion-indian-market-calendar/1.8.1/):** bundled 2026 data runs to 31 December 2026 (1.8.1, 3 December 2026; no holiday, session or event changed from 1.8.0). 1.8.0 added bounded 2026 exchange-session data, corrected NSE INR CDS hours (09:00-17:00 IST), separate currency holidays and date-specific Muhurat windows. Supported non-agri commodity hours distinguish US daylight-saving and standard-time seasons. No 2027 or agricultural-contract coverage claim. [Release details](https://github.com/AION-Analytics-India/aion-indian-market-calendar/blob/main/CHANGELOG.md)
-- **[Lithuania 1.3.0](https://pypi.org/project/aion-lithuanian-market-calendar/1.3.0/):** 16 Lithuanian statutory holiday entries, TARGET settlement utilities, 19 European session templates and verified 2026 full-day closures for Vilnius, Riga and Tallinn. Session templates are not verified holiday coverage for all 19 venues. [Release details](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar/blob/main/CHANGELOG.md)
+For published evidence, see **[AION Research](https://github.com/AION-Analytics-India/aion-research)**. The **[market-calendar data repository](https://github.com/AION-Analytics-India/aion-market-calendar-data)** supports both calendars but is not a separate end-user package.
 
-Both releases require Python >=3.10. Production automatic software installation remains disabled. Users must manually upgrade with pip; automatic calendar-data refresh does not install a new Python package. Earlier releases remain documented in the linked changelogs.
+## Flagship infrastructure
+
+**Flagship professional infrastructure:** [AION Intraday Infrastructure](https://github.com/AION-Analytics-India/aion-intraday-infrastructure) documents professional, licensed market-data processing, institutional quant analytics and proposed customer-isolated delivery. This is a documentation-only offer, not a retail trading product or a generally available signal lease.
+
+**Flagship execution and provenance:** [AION Setu](https://aionanalytics.in/models/order-execution-agent) is a universal broker-execution architecture focused on simpler customer API onboarding, local customer-controlled execution safeguards and an auditable signal-to-order chain. Broker-specific deployment and exchange approval remain separate gates. Pending Indian provisional patent application **202621086466** was filed by Lokesh Gupta individually; it is not a granted patent or a representation of automatic company ownership. Public technical evaluation and licensing are by institutional enquiry.
 
 ## Hosted products
 
@@ -92,6 +90,20 @@ These services have separate access conditions. Public client code does not incl
 - **[AION Setu](https://aionanalytics.in/models/order-execution-agent):** flagship device-resident, broker-neutral execution and provenance architecture. Guided broker API onboarding, customer-set execution limits and kill switches, and local signal-to-order evidence; permitted orders use validated broker integrations. Customer-authorised broker-facing evidence sharing is a proposed integration, not an existing universal feed. Institutional/developer evaluation by request; no public retail download. [Institutional access](https://aionanalytics.in/for-institutions).
 - **[Know Your Rights](https://aionanalytics.in/models/know-your-rights):** Indian-law questions to cited legal information in English, Hindi and Gujarati. Public text-only pilot, not legal advice; **new-question availability is governed by the live pilot page**, which currently displays a temporary pause. [Current pilot status](https://aionanalytics.in/models/know-your-rights/demo) · [Public client and documentation](https://github.com/AION-Analytics-India/know-your-rights)
 - **[Lithuanian Tax Assistant](https://aionanalytics.in/lt-tax-demo.html):** entered Lithuanian income to tax calculations with cited legal provisions, in Lithuanian and English. Public pilot, not individualized tax advice.
+
+## Mobile privacy and security (Android, pilot)
+
+[![Download for Android (pilot)](https://img.shields.io/badge/download-Android%20pilot-3fb950?logo=android&logoColor=white)](https://aionanalytics.in/models/prahari)
+
+**[AION Prahari](https://aionanalytics.in/models/prahari) · India.** Prahari checks your Android phone, on the phone, and shows only what needs your attention. Status: pilot; Android; English. The app is downloaded by email from the product page, and each feature there is labelled Live, In pilot or Planned. Subscriptions open after the pilot and are not on sale. Prahari has not been tested against real spyware, and how much spyware it finds is unmeasured. A match is a reason to look closely, not proof. [For organisations: pilot requests](https://aionanalytics.in/models/prahari/enterprise) · [Public documentation](https://github.com/AION-Analytics-India/.github/tree/main/products/prahari) · [Comparison](https://github.com/AION-Analytics-India/.github/blob/main/products/prahari/COMPARISON.md) · [Diagrams](https://github.com/AION-Analytics-India/.github/blob/main/products/DIAGRAMS.md)
+
+**[AION Sargas](https://aionanalytics.in/models/sargas) · Lithuania** ([English page](https://aionanalytics.in/models/sargas/en)): launching soon; limited pilot by email registration; pricing is planned and sales have not opened.
+
+The product pages are the authority for status and access. No price is published here. [Published article on DEV Community](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl) · [Hugging Face mirror](https://huggingface.co/spaces/aion-analytics-india/README) · [GitLab mirror](https://gitlab.com/aion-analytics-india/mobile-privacy-security).
+
+## Lithuanian products · machine-readable EN / LT
+
+[AION Sargas](https://aionanalytics.in/models/sargas) (launching soon), [Lithuanian Market Calendar](https://aionanalytics.in/models/lithuanian-market-calendar), and the [Lithuanian Tax Assistant pilot](https://aionanalytics.in/lt-tax-demo.html) have separate release conditions and rights. [Developer index `llms.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.txt) · [Lietuviškas `llms.lt.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt). The calendar is an MIT Python package; Sargas (launching soon) and the Tax Assistant (pilot) are not open-source software releases.
 
 ## Research and citations
 
@@ -121,6 +133,10 @@ Report package defects and documentation mistakes through the relevant repositor
 
 Do not post vulnerabilities, credentials or private data in public issues or Discussions. Follow the affected repository's published security policy where one is provided.
 
+## Hiring
+
+The current [Sales Architect opportunity](https://aionanalytics.in/careers) covers B2B and B2C sales, is remote within India, and uses a three-part challenge instead of a conventional CV or cover letter. Refer to the live careers page for current requirements, the application form and the published contact route.
+
 ## Company and legal notices
 
 AION Analytics Private Limited (India), founded by Lokesh Gupta, is an independent India-based AI systems and software company. It is not affiliated with Aion Analytics LLC (United States), AION Labs (Israel), or Polymathic's AION astronomy project. [Identity and disambiguation](https://aionanalytics.in/llms.txt)
@@ -130,7 +146,3 @@ Information, not advice. AION Analytics is not registered with SEBI as a Researc
 Three provisional patent applications are publicly disclosed: IN202621086466 (signal provenance / AION Setu, previously the Order Execution Agent), and IN202621118523 and IN202621119269 (Indian Market Intelligence). Proprietary implementations remain confidential. [Current product disclosures](https://aionanalytics.in/models)
 
 [Website](https://aionanalytics.in/) · [LinkedIn](https://www.linkedin.com/company/aion-analytics-india/) · [Hugging Face](https://huggingface.co/aion-analytics-india) · [Google Scholar](https://scholar.google.com/citations?user=QuCFm9YAAAAJ) · [X](https://x.com/aion_analytics_) · [YouTube](https://www.youtube.com/@aionanalytics) · [Instagram](https://www.instagram.com/aion_analytics/) · [Threads](https://www.threads.com/%40aion_analytics) · [Telegram](https://t.me/aionanalyticsindia) · [Discord](https://discord.gg/Dk9Pjc9cVa)
-
-## Hiring
-
-The current [Sales Architect opportunity](https://aionanalytics.in/careers) covers B2B and B2C sales, is remote within India, and uses a three-part challenge instead of a conventional CV or cover letter. Refer to the live careers page for current requirements, the application form and the published contact route.

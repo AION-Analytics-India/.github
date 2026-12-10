@@ -8,3 +8,5 @@
 - `SITE_MAP.md`: this map. No package dependency, model implementation, blanket license, tracking or scheduler is introduced.
 
 16 November 2026: Calendar entries in profile/README.md aligned to Indian 1.8.0 and Lithuanian 1.3.0 canonical releases. Data refresh is separate from disabled automatic software installation. Other product descriptions and profile positioning unchanged. NO_MAP_IMPACT runtime.
+
+10 December 2026: profile/README.md reordered on the founder's approval: open-source tools with `pip install` lines first, then start-here routes, featured repositories (calendars first), flagship infrastructure and hosted products; company and legal notices last. No text removed except the calendar verification date (now 10 December 2026, read on PyPI). NO_MAP_IMPACT runtime.
