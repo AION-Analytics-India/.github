@@ -27,7 +27,7 @@ Both releases require Python >=3.10. Production automatic software installation 
 
 ## Start here
 
-**Canonical GitHub home:** [github.com/AION-Analytics-India](https://github.com/AION-Analytics-India). The separate [AION-Analytics user profile](https://github.com/AION-Analytics) is a secondary account, **not another official organization or product catalogue**. Use this organization for public releases, research and developer issues.
+**Canonical GitHub home:** [github.com/AION-Analytics-India](https://github.com/AION-Analytics-India). The separate AION-Analytics account is a secondary maintainer account, **not another official organization or product catalogue**. Use this organization for public releases, research and developer issues.
 
 **This is the maintained publishing organization.** Start from the code repository if you plan to inspect, fork or contribute; use the listed PyPI release to install. The older [calendar documentation mirror](https://github.com/AION-Analytics-India/aion-indian-market-calendar-docs) is not the source repository.
 
@@ -86,7 +86,7 @@ These services have separate access conditions. Public client code does not incl
 - **[Veritas](https://aionanalytics.in/models/veritas):** pre-open probability bands for NIFTY 50, BANK NIFTY and SENSEX, with public post-session receipts including misses. NIFTY 50 live access has a **free 7-day trial** (verified email and passkey, no card; 168 hours including non-trading days); continued or other-index access requires a subscription. Live bands are not public without an eligible key. A band is not a trade instruction. [Trial and subscriptions](https://aionanalytics.in/veritas) · [Public model card](https://github.com/AION-Analytics-India/aion-veritas) · [Validation](https://aionanalytics.in/veritas/validation)
 - **[Sentinel](https://aionanalytics.in/models/sentinel):** public filings to dated financial, cash-flow, governance and company-relationship evidence for human analyst review. Access is restricted; current sampling and institutional availability are stated in the [catalogue](https://aionanalytics.in/apis). A screening result does not establish fraud or a regulatory violation.
 - **[Edge Engine](https://aionanalytics.in/models/edge-engine):** supported index-option market data to structured per-contract statistical output with an as-of time. Paid API access; supported indices and limitations are in the [catalogue](https://aionanalytics.in/apis).
-- **[Signal Infrastructure](https://aionanalytics.in/models/signal-infrastructure):** white-label signal-generation infrastructure leased as an API to eligible SEBI-registered Research Analysts, Investment Advisers and brokers. Not available to retail customers; no signal family currently qualifies for promotion. Pricing by enquiry.
+- **[Signal Infrastructure](https://aionanalytics.in/models/signal-infrastructure):** white-label signal-generation infrastructure leased as an API to eligible research analysts, investment advisers and brokers registered with SEBI. Not available to retail customers; no signal family currently qualifies for promotion. Pricing by enquiry.
 - **[AION Setu](https://aionanalytics.in/models/order-execution-agent):** flagship device-resident, broker-neutral execution and provenance architecture. Guided broker API onboarding, customer-set execution limits and kill switches, and local signal-to-order evidence; permitted orders use validated broker integrations. Customer-authorised broker-facing evidence sharing is a proposed integration, not an existing universal feed. Institutional/developer evaluation by request; no public retail download. [Institutional access](https://aionanalytics.in/for-institutions).
 - **[Know Your Rights](https://aionanalytics.in/models/know-your-rights):** Indian-law questions to cited legal information in English, Hindi and Gujarati. Public text-only pilot, not legal advice; **new-question availability is governed by the live pilot page**, which currently displays a temporary pause. [Current pilot status](https://aionanalytics.in/models/know-your-rights/demo) · [Public client and documentation](https://github.com/AION-Analytics-India/know-your-rights)
 - **[Lithuanian Tax Assistant](https://aionanalytics.in/lt-tax-demo.html):** entered Lithuanian income to tax calculations with cited legal provisions, in Lithuanian and English. Public pilot, not individualized tax advice.
@@ -97,13 +97,13 @@ These services have separate access conditions. Public client code does not incl
 
 **[AION Prahari](https://aionanalytics.in/models/prahari) · India.** Prahari checks your Android phone, on the phone, and shows only what needs your attention. Status: pilot; Android; English. The app is downloaded by email from the product page, and each feature there is labelled Live, In pilot or Planned. Subscriptions open after the pilot and are not on sale. Prahari has not been tested against real spyware, and how much spyware it finds is unmeasured. A match is a reason to look closely, not proof. [For organisations: pilot requests](https://aionanalytics.in/models/prahari/enterprise) · [Public documentation](https://github.com/AION-Analytics-India/.github/tree/main/products/prahari) · [Comparison](https://github.com/AION-Analytics-India/.github/blob/main/products/prahari/COMPARISON.md) · [Diagrams](https://github.com/AION-Analytics-India/.github/blob/main/products/DIAGRAMS.md)
 
-**[AION Sargas](https://aionanalytics.in/models/sargas) · Lithuania** ([English page](https://aionanalytics.in/models/sargas/en)): launching soon; limited pilot by email registration; pricing is planned and sales have not opened.
+**[AION Sargas](https://aionanalytics.in/models/sargas) · Lithuania** ([English page](https://aionanalytics.in/models/sargas/en)): limited Android pilot by email enquiry. Admission requires confirmation. Subscriptions are not on sale.
 
 The product pages are the authority for status and access. No price is published here. [Published article on DEV Community](https://dev.to/aion-analytics-in/what-can-an-android-phone-tell-you-about-privacy-a-guide-for-phone-owners-and-institutions-39jl) · [Hugging Face mirror](https://huggingface.co/spaces/aion-analytics-india/README) · [GitLab mirror](https://gitlab.com/aion-analytics-india/mobile-privacy-security).
 
 ## Lithuanian products · machine-readable EN / LT
 
-[AION Sargas](https://aionanalytics.in/models/sargas) (launching soon), [Lithuanian Market Calendar](https://aionanalytics.in/models/lithuanian-market-calendar), and the [Lithuanian Tax Assistant pilot](https://aionanalytics.in/lt-tax-demo.html) have separate release conditions and rights. [Developer index `llms.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.txt) · [Lietuviškas `llms.lt.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt). The calendar is an MIT Python package; Sargas (launching soon) and the Tax Assistant (pilot) are not open-source software releases.
+[AION Sargas](https://aionanalytics.in/models/sargas) (limited pilot), [Lithuanian Market Calendar](https://aionanalytics.in/models/lithuanian-market-calendar), and the [Lithuanian Tax Assistant pilot](https://aionanalytics.in/lt-tax-demo.html) have separate release conditions and rights. [Developer index `llms.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.txt) · [Lietuviškas `llms.lt.txt`](https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt). The calendar is an MIT Python package; Sargas (limited Android pilot) and the Tax Assistant (pilot) are not open-source software releases.
 
 ## Research and citations
 
@@ -146,3 +146,11 @@ Information, not advice. AION Analytics is not registered with SEBI as a Researc
 Three provisional patent applications are publicly disclosed: IN202621086466 (signal provenance / AION Setu, previously the Order Execution Agent), and IN202621118523 and IN202621119269 (Indian Market Intelligence). Proprietary implementations remain confidential. [Current product disclosures](https://aionanalytics.in/models)
 
 [Website](https://aionanalytics.in/) · [LinkedIn](https://www.linkedin.com/company/aion-analytics-india/) · [Hugging Face](https://huggingface.co/aion-analytics-india) · [Google Scholar](https://scholar.google.com/citations?user=QuCFm9YAAAAJ) · [X](https://x.com/aion_analytics_) · [YouTube](https://www.youtube.com/@aionanalytics) · [Instagram](https://www.instagram.com/aion_analytics/) · [Threads](https://www.threads.com/%40aion_analytics) · [Telegram](https://t.me/aionanalyticsindia) · [Discord](https://discord.gg/Dk9Pjc9cVa)
+
+## Regional product listings
+
+These external listings help people find the products. The official AION pages describe current availability and limitations.
+
+- [Built in Baltics | Lithuanian Tax Assistant](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)
+- [Built in Baltics | AION Sargas](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)
+- [Built in Baltics | AION Lithuanian Market Calendar](https://www.builtinbaltics.com/showcase/aion-lithuanian-market-calendar-mxlao2xz)

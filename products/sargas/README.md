@@ -1,6 +1,6 @@
 # AION Sargas · Lithuania
 
-**Android data-privacy and device-security assessment · development pilot.**
+**Android data-privacy and device-security assessment · limited pilot.**
 
 Machine-readable: [English llms.txt](llms.txt) · [Lietuviškas llms.txt](llms.lt.txt).
 
@@ -27,6 +27,10 @@ VPN/Private DNS compatibility and unobserved traffic limit the filter. Google Pl
 
 ## Plans: not on sale
 
-No price is published here. Pricing is planned and sales have not opened; the [product page](https://aionanalytics.in/models/sargas/en) shows the planned plans. Prices and included future recurring functions require product, legal, VAT, checkout and support sign-off. A limited shared India/Lithuania pilot is advertised. No automatic paid conversion.
+No price is published here. Pricing is planned and sales have not opened; the [product page](https://aionanalytics.in/models/sargas/en) describes the proposed subscriptions. Prices and included future recurring functions require product, legal, VAT, checkout and support sign-off. A limited shared India/Lithuania pilot is advertised. No automatic paid conversion.
 
 **Documentation-only publication. No APK, source licence or security warranty.** [Lithuanian description](README.lt.md) · [Live website](https://aionanalytics.in/models/sargas/en) · [Cross-platform publication status](../PUBLICATION_MANIFEST.md).
+
+Adults can enquire by email. Admission requires separate confirmation. Subscriptions are not on sale.
+
+[Regional product listing on Built in Baltics](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)

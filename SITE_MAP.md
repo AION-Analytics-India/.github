@@ -14,3 +14,5 @@
 10 December 2026: internal working files removed on the founder's instruction ("Remove internal files"): the folder `website-handoff-2026-11-06/` (6 November discovery audit and website handoff drafts), `products/DEVTO_DRAFT.md` and `products/tools/publish_devto.py`. The product documentation in `products/` and the profile README are unchanged apart from the two links to the removed draft. The files remain in the git history. NO_MAP_IMPACT runtime.
 
 10 December 2026: `LICENSE` added (AION Proprietary Licence for this repository's own files), founder's open-core licence decision of 10 December 2026. Each other repository's licence still governs that repository. NO_MAP_IMPACT runtime.
+
+13 December 2026 | Regional discovery links in the existing product documentation point to Built in Baltics. Product pages govern access and availability. These directory links do not change licensing or product functionality.

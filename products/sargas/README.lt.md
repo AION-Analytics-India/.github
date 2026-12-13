@@ -32,3 +32,7 @@ Kainas, PVM, programos funkcijas, pagalbą naudotojams ir mokėjimus dar reikia 
 **Čia skelbiama tik dokumentacija. Programos, išeities kodo licencijos ir saugumo garantijos nesuteikiamos.** [English](README.md) · [Paskelbimo būklė](../PUBLICATION_MANIFEST.md).
 
 *Prieš platesnį viešą platinimą lietuvišką tekstą turėtų peržiūrėti gimtakalbis redaktorius.*
+
+Ribotas "Android" bandomasis projektas. Kreipkitės el. paštu. Norint dalyvauti, reikia gauti atskirą patvirtinimą. Prenumeratos neparduodamos.
+
+[Regioninių produktų sąrašas svetainėje Built in Baltics](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)

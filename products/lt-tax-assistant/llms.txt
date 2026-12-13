@@ -30,3 +30,7 @@
 - The public pilot is free; any later paid release requires licensed Lithuanian tax-practice sign-off and separate approved terms. No subscription price, checkout, automatic VMI submission, advice, or compliance guarantee is asserted.
 - Where a result differs from VMI or the current statute, **the official authority prevails**. No personalised tax advice. Check the tax year and edition before acting.
 - No source-code licensing or permission to access user tax information is created by this public documentation.
+
+Entered income figures stay in the browser. This demonstration does not file a return.
+
+[Regional product listing on Built in Baltics](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)

@@ -29,10 +29,14 @@ Organizacija gali svarstyti ribotos apimties įrenginių rizikos vertinimą darb
 ## Techninės ribos, kainos ir prieiga
 
 - DNS filtras naudoja „Android“ VPN leidimą; gali būti nesuderinamas su kita VPN paslauga arba griežtu „Private DNS“. Nemato viso tinklo srauto. „Mac“ aplinkoje atliekama „iPhone“ atsarginės kopijos analizė nėra nuolatinė „iOS“ apsauga.
-- Pirmiesiems **100 priimtų** naudotojų bendroje „Sargas“ ir „Prahari“ bandomojoje programoje numatyta nemokama prieiga; registracijos užklausa savaime nereiškia priėmimo.
+- Bendrus bandomojo projekto apribojimus rasite oficialioje bandomojo projekto puslapyje. Prašymo pateikimas negarantuoja priėmimo.
 - Mokėjimai ir automatinis perėjimas į mokamą planą neįjungti.
 - Aptikimo veiksmingumas ir klaidingų pranešimų dažnis tikrų šnipinėjimo programų atveju neišmatuoti. Rekomenduojama palikti įjungtą „Google Play Protect“.
 
 ## Dokumentacijos ribos
 
 Viešas aprašas nesuteikia licencijos uždaram programos kodui, nepatvirtina saugumo bandymų ir nežada organizacijai parengtos stebėjimo sistemos. Specializuota lietuviška terminija dar laukia gimtakalbio peržiūros.
+
+Ribotas "Android" bandomasis projektas. Kreipkitės el. paštu. Norint dalyvauti, reikia gauti atskirą patvirtinimą. Prenumeratos neparduodamos.
+
+[Regioninių produktų sąrašas svetainėje Built in Baltics](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)

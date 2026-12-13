@@ -1,6 +1,6 @@
 # AION Sargas — Android mobile data privacy (English)
 
-> Lithuania-focused Android device-privacy and security **development pilot**. Official English product page: https://aionanalytics.in/models/sargas/en. Lithuanian edition: https://aionanalytics.in/models/sargas. Reviewed 2026-11-23. No public paid checkout or production malware-detection certification.
+> Lithuania-focused Android device-privacy and security **limited pilot**. Official English product page: https://aionanalytics.in/models/sargas/en. Lithuanian edition: https://aionanalytics.in/models/sargas. Reviewed 2026-11-23. No public paid checkout or production malware-detection certification.
 
 ## Languages and sources
 
@@ -29,10 +29,14 @@ A controlled evaluation may help organisations examine Android device-risk workf
 ## Platform, pricing and availability
 
 - Android OS; optional DNS filtering uses Android's VPN service and may conflict with an existing VPN or strict Private DNS and cannot intercept all traffic. macOS iPhone-backup diagnostics are a separate on-demand companion workflow, not iOS continuous filtering.
-- Pilot: first **100 admitted users across Sargas and Prahari together** receive free pilot access; requesting an email does not guarantee admission.
+- See the official page for shared pilot limits. An enquiry does not guarantee admission.
 - **Planned, not purchasable**: pricing is planned and sales have not opened; the planned plans are shown on https://aionanalytics.in/models/sargas/en . No payment, subscription entitlement or automatic conversion is in force.
 - Real-world spyware detection sensitivity/false positives remain unmeasured. Keep Google Play Protect enabled.
 
 ## Rights and interpretation
 
 Public documentation is not open-source release of Sargas, not independent security testing and not an enterprise guarantee. Use the official product pages to confirm current rollout status.
+
+Adults can enquire by email. Admission requires separate confirmation. Subscriptions are not on sale.
+
+[Regional product listing on Built in Baltics](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)

@@ -11,3 +11,7 @@ The demo invites 2026 income-by-type and selected Article 21 expense entries, sh
 This is a pilot, not personalised tax advice, VMI electronic filing or a licensed-practice-approved paid service. Confirm the relevant GPMĮ edition and year with [e-Seimas](https://e-seimas.lrs.lt/) and [VMI](https://www.vmi.lt/). No proprietary software or data licence is granted by this documentation.
 
 [Other Lithuania-related AION products](../../llms.txt) · [Lietuvių produktai](../../llms.lt.txt)
+
+Entered income figures stay in the browser. This demonstration does not file a return.
+
+[Regional product listing on Built in Baltics](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)

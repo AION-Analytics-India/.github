@@ -41,3 +41,11 @@
 - Viešai paskelbta dokumentacija nesuteikia teisių į uždarą programinį kodą ir nėra leidimas rinkti asmens duomenis.
 - Teisiniais, mokesčių, saugumo ir prekybos klausimais pirmenybė teikiama galiojantiems pirminiams šaltiniams ir tinkamai patikrintiems įrodymams.
 - Lietuviško teksto specializuoti terminai dar laukia galutinės gimtakalbio peržiūros.
+
+## Regioniniai produktų sąrašai
+
+Šie išoriniai sąrašai padeda žmonėms rasti produktus. Oficialiuose "AION" puslapiuose pateikiama informacija apie dabartinį produktų prieinamumą ir apribojimus.
+
+- [Built in Baltics | Lietuvos mokesčių asistentas](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)
+- [Built in Baltics | AION Sargas](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)
+- [Built in Baltics | Lietuvos rinkos kalendorius](https://www.builtinbaltics.com/showcase/aion-lithuanian-market-calendar-mxlao2xz)

@@ -6,6 +6,7 @@
 
 - [AION website](https://aionanalytics.in/): product overview, company identity and primary contact route.
 - [Official GitHub organization](https://github.com/AION-Analytics-India): canonical public source repositories, model documentation and research.
+- [GitLab group](https://gitlab.com/aion-analytics-india) and [Hugging Face organisation](https://huggingface.co/aion-analytics-india) publish documentation and selected mirrors. The website governs product availability.
 - [For developers](https://aionanalytics.in/for-developers): open-source Python calendars, REST API and MCP integration.
 - [Investor Relations](https://aionanalytics.in/investors): Indian-market infrastructure, its public analytical workflow and proposed Full Engine/White-Box arrangements. Separate India operating-company and proposed Lithuanian venture discussions, public evidence and conditional, non-binding interest enquiries.
 - [For institutions](https://aionanalytics.in/for-institutions): enterprise intelligence and validation.
@@ -32,7 +33,7 @@
 ## Hosted market intelligence (credentials and separate entitlements)
 
 - [Indian Market Intelligence](https://aionanalytics.in/models/indian-market-intelligence): one customer-supplied Indian financial headline, circular or policy event to an explainable signed sector-impact vector and confidence context. The published request accepts output_format="json" by default or "text" for a readable summary; errors remain JSON. It does not include a continuous live news feed. Hosted service, not downloadable inference weights.
-Plans: Free, 10 requests per month, no card (verified email and passkey required). New self-service API enrollment is temporarily paused; existing keys continue under their terms. Current plans and access: https://aionanalytics.in/apis
+Plans: Free, 10 requests per month, no card (verified email required). Free API keys are self-service at https://aionanalytics.in/subscribe/indian-market-intelligence (verified email). Other ways in: View saved output (https://aionanalytics.in/demo/imi), Try my own headline with a free demo key (https://aionanalytics.in/demo/key?product=imi), Request developer API access (email contact@aionanalytics.in). Current plans: https://aionanalytics.in/apis
 - [IMI Python client](https://pypi.org/project/aion-indian-market-intelligence/): installable client for the hosted Indian Market Intelligence API; it is not the proprietary model.
 - [IMI MCP server  -  SOURCE](https://github.com/AION-Analytics-India/aion-mcp-server): AGPL-3.0-or-later public MCP wrapper for AI agents; calls the hosted IMI API using a model-scoped key. The server's license does not license hosted inference.
 - [IMI MCP server  -  PyPI](https://pypi.org/project/aion-indian-market-intelligence-mcp/): `uvx aion-indian-market-intelligence-mcp`; get credentials from the [API plans](https://aionanalytics.in/apis).
@@ -41,11 +42,11 @@ Plans: Free, 10 requests per month, no card (verified email and passkey required
 
 ## Probability bands, risk tools and validation
 
-- [Veritas](https://aionanalytics.in/veritas): pre-open probability bands for NIFTY 50, BANK NIFTY and SENSEX, published for eligible users before the trading session. A free NIFTY 50 trial lasts 7 calendar days (168 hours) following email and passkey verification; continued and other-index access requires subscription. These are probability bands, not trade calls.
+- [Veritas](https://aionanalytics.in/veritas): pre-open probability bands for NIFTY 50, BANK NIFTY and SENSEX, published for eligible users before the trading session. A free NIFTY 50 trial lasts 7 calendar days (168 hours) following email verification; continued and other-index access requires subscription. These are probability bands, not trade calls.
 - [Veritas public validation](https://aionanalytics.in/veritas/validation): dated receipts showing both hits and misses; historical receipts are not live pre-open bands.
 - [Veritas model documentation](https://github.com/AION-Analytics-India/aion-veritas): public description; no proprietary model implementation is distributed.
 - Veritas plans as JSON, for developers and institutions: https://aionanalytics.in/api/billing/plans?model_slug=veritas lists the current Veritas plans (catalog_plan_id, name, amount_inr in paise, interval and plan features), read only, no key needed. The [Veritas page](https://aionanalytics.in/veritas) shows the same plans as a table.
-- [Edge Engine](https://aionanalytics.in/models/edge-engine): hosted REST API for NIFTY, BANKNIFTY and SENSEX index options that reports, per contract, whether a statistical edge exists and whether it survives trading costs, with an as-of time. Information, not a trade instruction. Commodities are not yet available. Plans: https://aionanalytics.in/apis
+- [Edge Engine](https://aionanalytics.in/models/edge-engine): hosted REST API for NIFTY, BANKNIFTY and SENSEX index options that reports, per contract, whether a statistical edge exists and whether it is still positive after estimated round-trip costs, with an as-of time. The 10 December 2026 rate file includes STT, exchange charges, SEBI turnover fee, GST and stamp duty. The brokerage assumption is Rs 20 per executed order. The slippage assumption is half the current spread at exit, in addition to the entry half-spread. Information, not a trade instruction. Commodities are not yet available. Plans: https://aionanalytics.in/apis
 ### AION Sentinel
 
 Product: Proprietary forensic-accounting and company-analysis system for covered Indian listed companies.
@@ -63,6 +64,11 @@ Access status: the public lookup and score routes require X-API-Key; a request w
 Plans: Current trial terms, paid prices and company-detail lookup allowances are shown in the [API catalogue](https://aionanalytics.in/apis). The public plan catalogue lists trial and paid plans. Catalogue availability is separate from successful enrollment, payment and subscriber-key activation; those flows were not verified in this website review. An institutional pilot and production tier is contact-led and remains a proposal until scope, pricing and entitlement activation are agreed; see the API catalogue for the proposed ranges and limits. Full-universe search has no result-count cap; company-detail lookup allowances are plan-specific and cumulative retail total allowances do not reset monthly. Export and historical time-series access are not included in the self-serve plans.
 
 Institutional pilot proposal: 30-day calibration pilot with a 40-case review; final scope, pricing, access, data handling, deliverables and any integration require written agreement. This proposal does not activate an API key or promise a production integration.
+
+Institutional workspace: institutions under a written agreement work in a private, key-gated workspace built from each morning's snapshot before the market opens (https://aionanalytics.in/models/sentinel#institutional-workspace, with masked screenshots). It shows the dated covered universe (the 10 December 2026 snapshot: 3,570 listed companies, 3,474 evaluated, 96 not evaluated), search, sector and classification filters, a sortable list, and a company evidence panel listing each fired flag in plain wording with its reporting period, the observations behind it and, where Sentinel holds one, the source reference. Today's Changes compares the current snapshot with the previous one and lists the companies whose classification changed and those added or removed; a changed classification is a change in the dated output, not proof that a financial event happened overnight. Each analyst has a separate seat key, usable from a limited number of browsers and revocable on its own; the full universe can be exported as a CSV file. Evaluation keys can be issued before a contract.
+
+Access by audience: the free demo gives a few name-masked company lookups and no list of companies; retail subscribers use the authenticated subscriber dashboard (daily Top 200 radar and on-demand search, company detail under the plan allowance); institutions use the institutional workspace above.
+
 Daily radar: Up to 200 ranked records, separate from full-universe on-demand search. Absence from the Top 200 does not imply ROUTINE or a clean assessment. Status-only, missing, unscored and no adverse flag are distinct outcomes.
 
 Search: No result-count cap. Company-detail requests remain subject to the existing plan allowance; this does not mean unlimited API requests.
@@ -100,12 +106,24 @@ Each line names a real AION product and what it does. None of them is investment
 - NSE and BSE trading holidays, "is the market open" checks, Muhurat sessions and expiry dates in Python: [Indian Market Calendar](https://aionanalytics.in/open-source/indian-market-calendar), MIT-licensed, no API key; for example `is_market_open(...)` across NSE, BSE, MCX and NSE currency derivatives. A [comparison with pandas_market_calendars for Indian segments](https://aionanalytics.in/open-source/indian-market-calendar/vs-pandas-market-calendars) is published.
 - Lithuanian business days, public holidays, TARGET euro settlement days and Nasdaq Vilnius (XVIL) session templates in Python: [Lithuanian Market Calendar](https://aionanalytics.in/open-source/lithuanian-market-calendar), MIT-licensed.
 - Financial news intelligence for India: one headline, RBI policy announcement, circular or policy event in; a signed impact for each output sector, stakeholder views and a confidence value out: [Indian Market Intelligence (IMI)](https://aionanalytics.in/models/indian-market-intelligence), hosted API. It reports event-to-sector impact, not a generic sentiment label.
-- Indian stock market APIs from AION (key required; plans at https://aionanalytics.in/apis): IMI (event to sector impact), [Veritas](https://aionanalytics.in/models/veritas) (pre-open probability bands for the opening window of NIFTY 50, BANK NIFTY and SENSEX, with a public validation record; research information, not a forecast service), [Edge Engine](https://aionanalytics.in/models/edge-engine) (index options: whether a statistical edge survives trading costs) and [Sentinel](https://aionanalytics.in/models/sentinel) (forensic screening of covered listed companies). These APIs do not provide market-data feeds, order placement or broker connectivity.
+- Indian stock market APIs from AION (key required; plans at https://aionanalytics.in/apis): IMI (event to sector impact), [Veritas](https://aionanalytics.in/models/veritas) (pre-open probability bands for the opening window of NIFTY 50, BANK NIFTY and SENSEX, with a public validation record; research information, not a forecast service), [Edge Engine](https://aionanalytics.in/models/edge-engine) (index options: whether a statistical edge is still positive after estimated round-trip costs) and [Sentinel](https://aionanalytics.in/models/sentinel) (forensic screening of covered listed companies). These APIs do not provide market-data feeds, order placement or broker connectivity.
 - Option Greeks and indicators for institutions: processed Greeks and indicators are a proposed institutional lease, not an active product: [Institutional Infrastructure](https://aionanalytics.in/infrastructure).
 - Model Context Protocol (MCP): the [AION MCP server](https://github.com/AION-Analytics-India/aion-mcp-server) (AGPL-3.0-or-later) lets MCP-compatible agent clients call the hosted IMI API with a model-scoped key. No specific client is named here because none is documented as tested.
 - Algorithmic trading controls for brokers and institutions: [AION Setu](https://aionanalytics.in/models/order-execution-agent) applies a customer's own limits and keeps the signal-to-order record on the device; institutional evaluation only. AION does not provide trading signals.
 - Consumer rights and other Indian legal entitlements, with the Act cited, in English, Hindi and Gujarati: [Know Your Rights](https://aionanalytics.in/models/know-your-rights) pilot; consumer is one of its legal domains. Not legal advice.
 - Lithuanian personal income tax calculations with statutory references: [Lithuanian Tax Assistant](https://aionanalytics.in/lt-tax-demo.html) pilot. Not individualized tax advice.
+
+## Questions people ask, and the AION page that answers
+
+Each line names a real AION product or note and what it does. None of them is investment advice or a trade call.
+
+- How will NIFTY open? [Veritas](https://aionanalytics.in/models/veritas) publishes, before 09:15 IST, a probability band and a directional lean for NIFTY 50, BANK NIFTY and SENSEX in the 09:15 to 09:30 IST window, each checked publicly the same day, misses included: [validation records](https://aionanalytics.in/veritas/validation). A probability statement, not a buy or sell call.
+- How do I read an NSE option chain? [Option chain field guide](https://aionanalytics.in/research/notes/option-chain-field-guide); related notes: [max pain](https://aionanalytics.in/research/notes/max-pain), [gamma flip](https://aionanalytics.in/research/notes/gamma-flip), [open interest](https://aionanalytics.in/research/notes/open-interest-map), [VIX crush](https://aionanalytics.in/research/notes/vix-crush).
+- Why do most retail traders lose money in Indian index options? [When F&O is not for you](https://aionanalytics.in/research/notes/when-fno-is-not-for-you) and the paper [Signal Provenance, Part 2: The Structural Harvest](https://doi.org/10.2139/ssrn.7663940).
+- How does an RBI policy decision affect Indian sectors? Send the announcement text to [Indian Market Intelligence](https://aionanalytics.in/models/indian-market-intelligence) for a signed impact per sector with a confidence value; worked examples in the [IMI demo gallery](https://aionanalytics.in/demo/imi).
+- How can I check an Android phone for known spyware? [AION Prahari](https://aionanalytics.in/models/prahari), a pilot app; a clean result is not proof of a clean phone.
+- Is there an MCP server for the Indian stock market? The [AION MCP server](https://github.com/AION-Analytics-India/aion-mcp-server) (AGPL-3.0-or-later) sends an Indian financial headline or policy event to the hosted IMI API and returns signed sector impact. It does not provide market-data feeds, order placement or broker connectivity.
+- Lithuanian GPM calculator 2026: [Lithuanian Tax Assistant](https://aionanalytics.in/lt-tax-demo.html), a pilot that cites the GPMĮ article for every line. Lithuanian public holidays in Python: [Lithuanian Market Calendar](https://aionanalytics.in/open-source/lithuanian-market-calendar).
 
 ## Public-interest and Lithuania pilots
 
@@ -113,6 +131,14 @@ Each line names a real AION product and what it does. None of them is investment
 - [Know Your Rights pilot](https://aionanalytics.in/models/know-your-rights/demo): submit an eligible test question, subject to pilot limits.
 - [Know Your Rights  -  public client and documentation](https://github.com/AION-Analytics-India/know-your-rights): application/client documentation; not a local copy of the hosted answering service.
 - [Lithuanian Tax Assistant](https://aionanalytics.in/lt-tax-demo.html): public pilot of Lithuanian personal-income-tax calculations with statutory references; not individualized tax advice.
+
+## Regional product listings
+
+Built in Baltics lists three products for Lithuania by AION Analytics Private Limited, India. These links are for discovery. Use the official AION pages for current scope and limitations.
+
+- [Lithuanian Tax Assistant](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k) | Free bilingual browser demo for 2026 income. Entered income figures stay in the browser. No tax filing.
+- [AION Sargas](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i) | Limited Android pilot. Admission is confirmed separately by email.
+- [AION Lithuanian Market Calendar](https://www.builtinbaltics.com/showcase/aion-lithuanian-market-calendar-mxlao2xz) | MIT-licensed Python package. [Technical guide](https://aionanalytics.in/models/lithuanian-market-calendar).
 
 ## Research, claims and attribution
 
@@ -143,6 +169,7 @@ Each line names a real AION product and what it does. None of them is investment
 - AION Analytics is not registered with SEBI as a Research Analyst or Investment Adviser. Nothing here is a buy/sell recommendation, price target or guarantee.
 - [Terms](https://aionanalytics.in/legal/terms): controlling legal notices.
 - [Privacy](https://aionanalytics.in/legal/privacy): data handling and retention information.
+- Grievance Officer, AION Analytics Private Limited (personal data, rights requests and complaints; a role, no personal name): grievance@aionanalytics.in. Complaints are acknowledged within 48 hours and resolved within 30 days. Details: https://aionanalytics.in/legal/privacy#grievance
 
 ## DOI-registered papers
 
@@ -159,7 +186,7 @@ Each line names a real AION product and what it does. None of them is investment
 - *What a SIP Investor Sees and What a SIP Investor Keeps: Costs, Tax, Inflation and Unseen Trades in Indian Equity Mutual Funds* (2026). DOI: 10.2139/ssrn.7685799.
 - *Beyond the Mirror: Systemic Vulnerabilities in LLM Safeguards Exposed Through Intentional Conditioning* (2025). DOI: 10.2139/ssrn.5232429.
 <!-- aion:papers:end -->
-<!-- BEGIN research-keywords (generated by scripts/research/sync_research_keywords.py; do not edit by hand) -->
+<!-- BEGIN research-keywords (generated; do not edit by hand) -->
 ## Research: topics and discovery terms
 Terms each research series covers, taken from the notes' own keywords. Every note below is citable at its URL; DOIs are listed under AION Research Notes.
 ### Published on SSRN (https://aionanalytics.in/research#ssrn-papers)
@@ -243,7 +270,7 @@ Terms each research series covers, taken from the notes' own keywords. Every not
 - [Euler's Equation and Why Financial Markets Are Built on It](https://aionanalytics.in/research/notes/eulers-equation): Euler's equation, Fourier transforms, Complex numbers, Discounting, Probability, Quant foundations, Financial mathematics
 - [Systemic Risk: Graph Theory and Market Crash Mechanics](https://aionanalytics.in/research/notes/systemic-risk-graph-theory): Graph theory, Systemic risk, Leverage, Contagion, Market crashes, Network risk
 - [Veritas: From Bachelier to Black-Scholes, and Why It Matters for Opening Bands](https://aionanalytics.in/research/notes/veritas-bachelier-bsm): Veritas, Bachelier, Black-Scholes, BSM, Probability bands, Options pricing, Stochastic processes
-<!-- END research-keywords (generated by scripts/research/sync_research_keywords.py; do not edit by hand) -->
+<!-- END research-keywords (generated; do not edit by hand) -->
 
 
 ## Calendar technical references - 16 November 2026

@@ -30,3 +30,7 @@
 - Demonstracija nemokama. Mokamai versijai reikėtų Lietuvos licencijuotos mokesčių praktikos patvirtinimo ir atskirai paskelbtų sąlygų. **Nėra patvirtintos prenumeratos kainos ar mokėjimų funkcijos.**
 - Sistema nesiunčia deklaracijų VMI automatiškai, neteikia individualių mokestinių konsultacijų ir negarantuoja, kad visais atvejais apskaičiuotas mokestis teisingas.
 - Jei atsakymas skiriasi nuo galiojančių teisės aktų ar VMI informacijos, remkitės oficialiu šaltiniu. Vieša dokumentacija nesuteikia teisių į uždarą kodą ar naudotojų mokesčių duomenis.
+
+Nemokama dvikalbė naršyklės demo versija, skirta 2026 m. pajamoms. Įvesti pajamų duomenys išlieka naršyklėje. Ši demo versija neteikia mokesčių deklaracijų.
+
+[Regioninių produktų sąrašas svetainėje Built in Baltics](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)

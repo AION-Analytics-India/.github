@@ -30,7 +30,7 @@
 - [Know Your Rights client and documentation](https://github.com/AION-Analytics-India/know-your-rights): public client for the hosted Indian legal-information pilot. Product page: https://aionanalytics.in/models/know-your-rights
 - [Lithuanian Tax Assistant guide](https://github.com/AION-Analytics-India/.github/blob/main/products/lt-tax-assistant/llms.txt): browser pilot of Lithuanian personal-income-tax calculations with statutory references. Pilot, not tax advice.
 - [AION Prahari](https://aionanalytics.in/models/prahari) (India): Android app that checks the phone on the phone and shows what needs attention. Status: pilot; the Android app is downloaded by email from the page; each feature is labelled Live, In pilot or Planned; subscriptions open after the pilot and are not on sale. It has not been tested against real spyware; how much spyware it finds is unmeasured. Organisations: https://aionanalytics.in/models/prahari/enterprise . Public documentation: https://github.com/AION-Analytics-India/.github/tree/main/products/prahari . Not an open-source release.
-- [AION Sargas guide](https://github.com/AION-Analytics-India/.github/blob/main/products/sargas/llms.txt) (Lithuania): Android phone privacy. Status on the website (https://aionanalytics.in/models/sargas): launching soon; limited pilot by email registration; pricing is planned and sales have not opened. Not an open-source release.
+- [AION Sargas guide](https://github.com/AION-Analytics-India/.github/blob/main/products/sargas/llms.txt) (Lithuania): Android phone privacy. Status on the website (https://aionanalytics.in/models/sargas): limited Android pilot by email enquiry. Admission requires confirmation. Subscriptions are not on sale. Not an open-source release.
 - Lithuanian-language index: https://github.com/AION-Analytics-India/.github/blob/main/llms.lt.txt
 
 ## Research citations
@@ -43,3 +43,11 @@
 - Each repository's licence covers only that repository's code and documentation as stated in it. No repository licenses a hosted AION model, its weights or its methodology.
 - AION publishes information, not investment, legal or tax advice. AION Analytics is not a SEBI-registered Research Analyst or Investment Adviser. No output is an instruction to buy or sell.
 - Terms: https://aionanalytics.in/legal/terms . Privacy: https://aionanalytics.in/legal/privacy
+
+## Regional product listings
+
+These external listings help people find the products. The official AION pages describe current availability and limitations.
+
+- [Built in Baltics | Lithuanian Tax Assistant](https://www.builtinbaltics.com/showcase/lithuanian-tax-assistant-mxl1tc6k)
+- [Built in Baltics | AION Sargas](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i)
+- [Built in Baltics | AION Lithuanian Market Calendar](https://www.builtinbaltics.com/showcase/aion-lithuanian-market-calendar-mxlao2xz)

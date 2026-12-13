@@ -1,6 +1,6 @@
 # AION mobile privacy and device security
 
-**Documentation-only public catalogue · reviewed 7 December 2026.** AION Prahari (India) and AION Sargas (Lithuania) are regional editions of an Android privacy and security app. [Prahari](https://aionanalytics.in/models/prahari) is a pilot: Android, English, downloaded by email from its page, each feature labelled Live, In pilot or Planned there; organisations request a pilot on [its organisations page](https://aionanalytics.in/models/prahari/enterprise). [Sargas](https://aionanalytics.in/models/sargas) is launching soon. Neither has been tested against real spyware; detection is unmeasured. No paid checkout exists.
+**Documentation-only public catalogue · reviewed 13 December 2026.** AION Prahari (India) and AION Sargas (Lithuania) are regional editions of an Android privacy and security app. [Prahari](https://aionanalytics.in/models/prahari) is a pilot: Android, English, downloaded by email from its page, each feature labelled Live, In pilot or Planned there; organisations request a pilot on [its organisations page](https://aionanalytics.in/models/prahari/enterprise). [Sargas](https://aionanalytics.in/models/sargas) is a limited Android pilot by email enquiry. Neither has been tested against real spyware; detection is unmeasured. No paid checkout exists.
 
 - [Prahari: India](prahari/README.md) · [Prahari comparison](prahari/COMPARISON.md)
 - [Sargas: English](sargas/README.md) · [Sargas: Lietuvių](sargas/README.lt.md) · [English llms](sargas/llms.txt) · [Lietuviškas llms](sargas/llms.lt.txt)
@@ -33,3 +33,5 @@ The DNS filter relies on Android VPN service and may conflict with another VPN o
 No price is published here. Prahari: subscriptions open after the pilot and are not on sale ([product page](https://aionanalytics.in/models/prahari)). Sargas: pricing is planned and sales have not opened ([product page](https://aionanalytics.in/models/sargas)). Free pilot access never converts automatically to paid access.
 
 **Rights:** Public documentation only. No software/source-code distribution, open-source licence, security warranty or authorisation to inspect private device data is granted. See the website's applicable terms before use.
+
+[Sargas on Built in Baltics](https://www.builtinbaltics.com/showcase/aion-sargas-mxlag76i) (regional listing).
