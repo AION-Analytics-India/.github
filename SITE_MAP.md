@@ -16,3 +16,5 @@
 10 December 2026: `LICENSE` added (AION Proprietary Licence for this repository's own files), founder's open-core licence decision of 10 December 2026. Each other repository's licence still governs that repository. NO_MAP_IMPACT runtime.
 
 13 December 2026 | Regional discovery links in the existing product documentation point to Built in Baltics. Product pages govern access and availability. These directory links do not change licensing or product functionality.
+
+16 December 2026: `careers/` added, with one page for Lithuania (freelance Lithuanian translator and language editor, in Lithuanian) and one for India, both pointing to https://aionanalytics.in/careers, which governs. The Hiring section of profile/README.md links to them. NO_MAP_IMPACT runtime.

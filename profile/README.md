@@ -135,6 +135,8 @@ Do not post vulnerabilities, credentials or private data in public issues or Dis
 
 ## Hiring
 
+Lietuva: [Lietuvių kalbos vertėjas (-a) ir redaktorius (-ė), laisvai samdomas (-a)](https://github.com/AION-Analytics-India/.github/blob/main/careers/lithuania/README.md). All roles: [careers](https://github.com/AION-Analytics-India/.github/blob/main/careers/README.md).
+
 The current [Sales Architect opportunity](https://aionanalytics.in/careers) covers B2B and B2C sales, is remote within India, and uses a three-part challenge instead of a conventional CV or cover letter. Refer to the live careers page for current requirements, the application form and the published contact route.
 
 ## Company and legal notices
